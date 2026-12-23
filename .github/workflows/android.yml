@@ -26,7 +26,6 @@ jobs:
           gradle-version: '8.9'
 
       - name: Compilar APK
-        working-directory: MisListasAndroid
         run: gradle assembleDebug
 
       - name: Guardar APK
